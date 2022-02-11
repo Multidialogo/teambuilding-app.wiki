@@ -17,6 +17,7 @@ create_notification(
 )
 
 ```
-You can extend teambuilding.site.models.Notification if you need further fields in your model.
+You can extend [teambuilding.site.models.Notification](https://github.com/Multidialogo/teambuilding-app/blob/95eb56f167d499beb5d0a239b9891061ad53c497/teambuilding/site/models.py#L127) 
+if you need further fields in your model.
 
 ## Events
