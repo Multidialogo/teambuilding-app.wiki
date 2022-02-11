@@ -1,5 +1,3 @@
-# Core Documentation
-
 ## Notifications
 
 ## Events
