@@ -2,4 +2,4 @@
 
 #### Provisioning
 
-With _provisioning_ we imply the process of provisioning both the source code of an application and a portable environment able to run it consistently across different systems.
+With _provisioning_ we imply the process of provisioning both the source code of an application and a portable environment able to run it reliably across different systems.
