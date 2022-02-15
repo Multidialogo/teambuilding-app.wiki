@@ -64,3 +64,4 @@ event = create_event(start_date,end_date,event_title,event_desc)
 
 event_noti_manager.notify(event)
 ```
+Feel free to add your custom _create_x_event_notification_manager_ function in your tasks.py module.
